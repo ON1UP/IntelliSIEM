@@ -44,31 +44,6 @@ Detection Engine (Coming Next)
 
 ---
 
-## 📂 Project Structure
-
-IntelliSIEM/
-
-├── agent/  
-├── backend/  
-│   ├── config/  
-│   ├── data/  
-│   │   ├── alerts/  
-│   │   ├── normalized_logs/  
-│   │   └── raw_logs/  
-│   ├── detection/  
-│   ├── ingestion/  
-│   ├── normalisation/  
-│   ├── response/  
-│   ├── storage/  
-│   ├── transport/  
-│   └── utils/  
-│  
-├── frontend/  
-├── scripts/  
-└── tests/  
-
----
-
 ## 🧠 Design Principles
 
 - Clear separation of concerns  
@@ -142,3 +117,4 @@ Next Milestone: Detection Engine
 ## 📜 License
 
 MIT License
+
